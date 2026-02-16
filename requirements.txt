@@ -1,0 +1,29 @@
+# Core dependencies
+snowflake-connector-python>=3.7.0
+sqlalchemy>=2.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+sqlparse>=0.4.0
+
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Configuration
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Database
+psycopg2-binary>=2.9.0
+alembic>=1.13.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+httpx>=0.26.0
+
+# Utilities
+cryptography>=41.0.0
+python-dateutil>=2.8.0

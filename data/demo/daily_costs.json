@@ -1,0 +1,182 @@
+[
+  {
+    "date": "2024-01-01",
+    "total_cost": 689.6290484343787,
+    "total_queries": 316,
+    "credits_used": 221.11106574224007
+  },
+  {
+    "date": "2024-01-02",
+    "total_cost": 683.2033445102232,
+    "total_queries": 288,
+    "credits_used": 196.1950192371229
+  },
+  {
+    "date": "2024-01-03",
+    "total_cost": 536.367514802093,
+    "total_queries": 266,
+    "credits_used": 168.11346413031836
+  },
+  {
+    "date": "2024-01-04",
+    "total_cost": 590.4859981191078,
+    "total_queries": 280,
+    "credits_used": 185.8595602050254
+  },
+  {
+    "date": "2024-01-05",
+    "total_cost": 572.829714177847,
+    "total_queries": 277,
+    "credits_used": 166.21241136210728
+  },
+  {
+    "date": "2024-01-06",
+    "total_cost": 517.6115682092674,
+    "total_queries": 265,
+    "credits_used": 164.77480720053725
+  },
+  {
+    "date": "2024-01-07",
+    "total_cost": 643.7956408536268,
+    "total_queries": 296,
+    "credits_used": 185.49191024057453
+  },
+  {
+    "date": "2024-01-08",
+    "total_cost": 578.8658638313677,
+    "total_queries": 273,
+    "credits_used": 176.0308598231018
+  },
+  {
+    "date": "2024-01-09",
+    "total_cost": 658.2524479743184,
+    "total_queries": 323,
+    "credits_used": 203.60900541840599
+  },
+  {
+    "date": "2024-01-10",
+    "total_cost": 648.74084382933,
+    "total_queries": 287,
+    "credits_used": 214.1407993459884
+  },
+  {
+    "date": "2024-01-11",
+    "total_cost": 627.8222830741254,
+    "total_queries": 271,
+    "credits_used": 203.83992499986422
+  },
+  {
+    "date": "2024-01-12",
+    "total_cost": 585.5877411320678,
+    "total_queries": 284,
+    "credits_used": 185.1184268292838
+  },
+  {
+    "date": "2024-01-13",
+    "total_cost": 547.8377753951377,
+    "total_queries": 288,
+    "credits_used": 160.283815677131
+  },
+  {
+    "date": "2024-01-14",
+    "total_cost": 602.3351545057302,
+    "total_queries": 290,
+    "credits_used": 193.92317466441355
+  },
+  {
+    "date": "2024-01-15",
+    "total_cost": 13321.395285718349,
+    "total_queries": 1784,
+    "credits_used": 3922.001498355366
+  },
+  {
+    "date": "2024-01-16",
+    "total_cost": 651.7163706243937,
+    "total_queries": 290,
+    "credits_used": 186.86072019720683
+  },
+  {
+    "date": "2024-01-17",
+    "total_cost": 596.8314761227532,
+    "total_queries": 286,
+    "credits_used": 171.00797471976725
+  },
+  {
+    "date": "2024-01-18",
+    "total_cost": 591.875979289796,
+    "total_queries": 249,
+    "credits_used": 172.9534875258406
+  },
+  {
+    "date": "2024-01-19",
+    "total_cost": 651.5605130405128,
+    "total_queries": 306,
+    "credits_used": 200.30591012992744
+  },
+  {
+    "date": "2024-01-20",
+    "total_cost": 634.1532035141392,
+    "total_queries": 287,
+    "credits_used": 195.30052337887378
+  },
+  {
+    "date": "2024-01-21",
+    "total_cost": 645.6474358179877,
+    "total_queries": 310,
+    "credits_used": 202.50793719979436
+  },
+  {
+    "date": "2024-01-22",
+    "total_cost": 546.0681840612513,
+    "total_queries": 278,
+    "credits_used": 176.39499119680443
+  },
+  {
+    "date": "2024-01-23",
+    "total_cost": 619.4911467884,
+    "total_queries": 275,
+    "credits_used": 195.53165521370724
+  },
+  {
+    "date": "2024-01-24",
+    "total_cost": 584.1614418753771,
+    "total_queries": 270,
+    "credits_used": 178.8532046311268
+  },
+  {
+    "date": "2024-01-25",
+    "total_cost": 583.4143112916385,
+    "total_queries": 272,
+    "credits_used": 187.35342225378906
+  },
+  {
+    "date": "2024-01-26",
+    "total_cost": 595.2782244242882,
+    "total_queries": 272,
+    "credits_used": 179.6142000302351
+  },
+  {
+    "date": "2024-01-27",
+    "total_cost": 639.2336556399894,
+    "total_queries": 283,
+    "credits_used": 194.516017995212
+  },
+  {
+    "date": "2024-01-28",
+    "total_cost": 577.8134962898608,
+    "total_queries": 287,
+    "credits_used": 169.80645757254928
+  },
+  {
+    "date": "2024-01-29",
+    "total_cost": 565.9999251821332,
+    "total_queries": 277,
+    "credits_used": 173.7745566392619
+  },
+  {
+    "date": "2024-01-30",
+    "total_cost": 549.0115690066791,
+    "total_queries": 270,
+    "credits_used": 170.55597602037355
+  }
+]

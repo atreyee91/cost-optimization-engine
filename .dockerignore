@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+dashboards/node_modules/
+dashboards/.vite/
+dashboards/dist/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+docker-compose.override.yml
+*.md
+docs/
+scripts/
+tests/

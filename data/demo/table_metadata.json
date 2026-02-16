@@ -1,0 +1,222 @@
+[
+  {
+    "table_name": "events",
+    "schema_name": "public",
+    "row_count": 500000000,
+    "size_bytes": 536870912000,
+    "size_gb": 500,
+    "last_accessed": "2023-11-26T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "clickstream",
+    "schema_name": "public",
+    "row_count": 300000000,
+    "size_bytes": 322122547200,
+    "size_gb": 300,
+    "last_accessed": "2023-11-16T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "transactions",
+    "schema_name": "public",
+    "row_count": 200000000,
+    "size_bytes": 214748364800,
+    "size_gb": 200,
+    "last_accessed": "2023-12-14T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "user_activity",
+    "schema_name": "public",
+    "row_count": 150000000,
+    "size_bytes": 161061273600,
+    "size_gb": 150,
+    "last_accessed": "2023-12-12T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "api_logs",
+    "schema_name": "logs",
+    "row_count": 400000000,
+    "size_bytes": 429496729600,
+    "size_gb": 400,
+    "last_accessed": "2023-11-04T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "customers",
+    "schema_name": "analytics",
+    "row_count": 50000000,
+    "size_bytes": 53687091200,
+    "size_gb": 50,
+    "last_accessed": "2023-11-18T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "orders",
+    "schema_name": "analytics",
+    "row_count": 80000000,
+    "size_bytes": 85899345920,
+    "size_gb": 80,
+    "last_accessed": "2023-12-17T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "products",
+    "schema_name": "analytics",
+    "row_count": 10000000,
+    "size_bytes": 10737418240,
+    "size_gb": 10,
+    "last_accessed": "2023-12-01T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "inventory",
+    "schema_name": "analytics",
+    "row_count": 25000000,
+    "size_bytes": 26843545600,
+    "size_gb": 25,
+    "last_accessed": "2023-11-15T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "payments",
+    "schema_name": "analytics",
+    "row_count": 60000000,
+    "size_bytes": 64424509440,
+    "size_gb": 60,
+    "last_accessed": "2023-12-07T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "countries",
+    "schema_name": "public",
+    "row_count": 10000,
+    "size_bytes": 10737418.24,
+    "size_gb": 0.01,
+    "last_accessed": "2023-11-07T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "currencies",
+    "schema_name": "public",
+    "row_count": 1000,
+    "size_bytes": 1073741.824,
+    "size_gb": 0.001,
+    "last_accessed": "2023-12-24T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "time_zones",
+    "schema_name": "public",
+    "row_count": 1000,
+    "size_bytes": 1073741.824,
+    "size_gb": 0.001,
+    "last_accessed": "2023-12-29T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "campaigns",
+    "schema_name": "marketing",
+    "row_count": 5000000,
+    "size_bytes": 5368709120,
+    "size_gb": 5,
+    "last_accessed": "2023-11-24T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "ad_impressions",
+    "schema_name": "marketing",
+    "row_count": 100000000,
+    "size_bytes": 107374182400,
+    "size_gb": 100,
+    "last_accessed": "2023-11-12T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "conversions",
+    "schema_name": "marketing",
+    "row_count": 20000000,
+    "size_bytes": 21474836480,
+    "size_gb": 20,
+    "last_accessed": "2023-12-22T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  },
+  {
+    "table_name": "email_sent",
+    "schema_name": "marketing",
+    "row_count": 15000000,
+    "size_bytes": 16106127360,
+    "size_gb": 15,
+    "last_accessed": "2023-12-08T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "events_2023",
+    "schema_name": "archive",
+    "row_count": 200000000,
+    "size_bytes": 214748364800,
+    "size_gb": 200,
+    "last_accessed": "2023-07-05T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "events_2024_q1",
+    "schema_name": "archive",
+    "row_count": 150000000,
+    "size_bytes": 161061273600,
+    "size_gb": 150,
+    "last_accessed": "2023-09-03T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "transactions_2023",
+    "schema_name": "archive",
+    "row_count": 100000000,
+    "size_bytes": 107374182400,
+    "size_gb": 100,
+    "last_accessed": "2023-08-04T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "old_user_activity",
+    "schema_name": "archive",
+    "row_count": 80000000,
+    "size_bytes": 85899345920,
+    "size_gb": 80,
+    "last_accessed": "2023-06-15T00:00:00",
+    "partition_key": "created_at",
+    "clustering_keys": "id,created_at"
+  },
+  {
+    "table_name": "legacy_logs",
+    "schema_name": "archive",
+    "row_count": 500000000,
+    "size_bytes": 536870912000,
+    "size_gb": 500,
+    "last_accessed": "2023-04-26T00:00:00",
+    "partition_key": null,
+    "clustering_keys": null
+  }
+]

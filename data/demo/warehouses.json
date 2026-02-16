@@ -1,0 +1,17 @@
+[
+  {
+    "name": "XS_ANALYTICS",
+    "size": "XSMALL",
+    "credits_per_hour": 0.0004
+  },
+  {
+    "name": "MEDIUM_LOAD",
+    "size": "MEDIUM",
+    "credits_per_hour": 0.0014
+  },
+  {
+    "name": "LARGE_COMPUTE",
+    "size": "LARGE",
+    "credits_per_hour": 0.0028
+  }
+]

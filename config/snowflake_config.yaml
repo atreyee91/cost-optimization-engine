@@ -1,0 +1,87 @@
+# Snowflake Configuration
+# ======================
+# Connection settings for Snowflake data collection.
+# Copy this file to snowflake_config.yaml and update with your credentials.
+
+# Required: Connection Parameters
+# -------------------------------
+account: "your_account.your_region"  # e.g., "mycompany.us-east-1"
+user: "your_username"
+
+# Optional: Authentication
+# -----------------------
+# Password authentication (not recommended for production)
+# password: "your_password"
+
+# Key pair authentication (recommended)
+# private_key_file: "/path/to/private_key.p8"
+# private_key_passphrase: "your_passphrase"  # If key is encrypted
+
+# OAuth authentication
+# authenticator: "oauth"
+# token: "your_oauth_token"
+
+# Optional: Session Parameters
+# ---------------------------
+warehouse: "COMPUTE_WH"  # Default warehouse
+database: "SNOWFLAKE"   # Account usage database
+schema: "ACCOUNT_USAGE" # Account usage schema
+role: "ACCOUNTADMIN"    # Role for accessing account usage
+
+# Cost Configuration
+# -----------------
+cost:
+  # Cost per credit (USD)
+  # Standard Snowflake: $2.00/credit
+  # Enterprise: varies by edition
+  cost_per_credit: 2.00
+
+  # Warehouse credits per second (override defaults if needed)
+  # warehouse_credits_per_second:
+  #   XSMALL: 0.000278
+  #   SMALL: 0.000556
+  #   MEDIUM: 0.001111
+  #   LARGE: 0.002222
+  #   XLARGE: 0.004444
+
+# Collection Settings
+# -------------------
+collection:
+  # State file for incremental collection
+  state_file: "~/.cost_engine/snowflake_state.json"
+
+  # Default lookback for initial collection (hours)
+  lookback_hours: 24
+
+  # Retry settings
+  retry_count: 3
+  retry_delay: 1.0  # seconds
+
+  # Query limits
+  max_queries_per_run: 10000
+
+  # Query filters
+  # excluded_users:
+  #   - "SYSTEM"
+  #   - "INGESTION_USER"
+
+  # excluded_warehouses:
+  #   - "LOAD_WH"
+
+# Logging
+# -------
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Storage (for caching/archiving collected data)
+# ------------------------------------------------
+storage:
+  # Output directory for collected data
+  output_dir: "./data"
+
+  # File naming
+  # {date} -会被替换为日期
+  # {warehouse} -会被替换为仓库名
+  # query_log_file: "queries_{date}.json"
+  # daily_cost_file: "daily_costs_{date}.json"
